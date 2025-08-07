@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact page of a simple, modern, and responsive PWA example.">
+    <meta name="theme-color" content="#6366f1">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="images/icons/web-app-manifest-192x192.png">
+    <link rel="stylesheet" href="css/style.css">
+    <title>WAFAA  - Contact</title>
+</head>
+<body>
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="logo">WAFAA </a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+<main>
+  <div class="content contact-content">
+    <section class="contact-hero">
+      <h1>Contact WAFAA</h1>
+      <p class="subtitle">We'd love to hear from you! Reach out with your questions or feedback.</p>
+    </section>
+    <section class="contact-form-section">
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p>Email: <a href="mailto:info@wafaa.com">info@wafaa.com</a></p>
+        <p>Phone: <a href="tel:+1234567890">+1 234 567 890</a></p>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2024 WAFAA . All rights reserved.</p>
+    </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
